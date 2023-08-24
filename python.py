@@ -2,6 +2,8 @@ import pygame
 import time
 import random
  
+import utils.transport
+import utils.session
 pygame.init()
  
 white = (255, 255, 255)
